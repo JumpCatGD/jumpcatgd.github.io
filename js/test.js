@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 250);
     }
 
-    function Clippy(text) {
+    function window.Clippy(text) {
         navigator.clipboard.writeText(text);
         discordBtn.textContent = "Copied!";
         setTimeout(() => {
