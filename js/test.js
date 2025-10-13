@@ -29,6 +29,14 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 250);
     }
 
+    function Clippy(text) {
+        navigator.clipboard.writeText(text);
+        button.textContent = "Copied!";
+        setTimeout(() => {
+            button.textContent = "Discord";
+        }, 500);
+    }
+
     buttons.forEach(button => {
         button.addEventListener('click', function() {
             if (!elementsHidden) {
