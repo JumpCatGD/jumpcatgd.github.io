@@ -1,10 +1,15 @@
-    function Clippy(text) {
-        navigator.clipboard.writeText(text);
-        discordBtn.textContent = "Copied!";
-        setTimeout(() => {
-            discordBtn.textContent = "Discord";
-        }, 500);
-    }
+const discordBtn = document.querySelector('#discord');
+  function Clippy(text) {
+    navigator.clipboard.writeText(text).then(() => {
+      const h1 = discordBtn.querySelector('h1');
+      h1.textContent = "Copied!";
+
+      setTimeout(() => {
+        h1.textContent = "Discord";
+      }, 1000);
+    });
+  }
+
 document.addEventListener('DOMContentLoaded', function() {
     const buttons = document.querySelectorAll('.card');
     const logo = document.querySelector('.logo');
@@ -16,7 +21,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const aboutElement = document.querySelector('.about');
     const aboutText = document.querySelector('.about-text');
     const contactToggleBtn = document.getElementById('contacts');
-    const discordBtn = document.querySelector('.discord');
     const supportBtns = document.querySelector('.support');
     const supportToggleBtn = document.getElementById('support');
     supportBtns.classList.add('hidden');
