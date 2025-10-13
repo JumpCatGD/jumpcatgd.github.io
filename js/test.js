@@ -1,3 +1,10 @@
+    function Clippy(text) {
+        navigator.clipboard.writeText(text);
+        discordBtn.textContent = "Copied!";
+        setTimeout(() => {
+            discordBtn.textContent = "Discord";
+        }, 500);
+    }
 document.addEventListener('DOMContentLoaded', function() {
     const buttons = document.querySelectorAll('.card');
     const logo = document.querySelector('.logo');
@@ -27,14 +34,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 logoText.classList.remove('text-fade-reverse');
             }, 250);
         }, 250);
-    }
-
-    function window.Clippy(text) {
-        navigator.clipboard.writeText(text);
-        discordBtn.textContent = "Copied!";
-        setTimeout(() => {
-            discordBtn.textContent = "Discord";
-        }, 500);
     }
 
     buttons.forEach(button => {
