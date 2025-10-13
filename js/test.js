@@ -31,9 +31,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function Clippy(text) {
         navigator.clipboard.writeText(text);
-        button.textContent = "Copied!";
+        discordBtn.textContent = "Copied!";
         setTimeout(() => {
-            button.textContent = "Discord";
+            discordBtn.textContent = "Discord";
         }, 500);
     }
 
